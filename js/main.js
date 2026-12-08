@@ -1,4 +1,8 @@
 const APPS = [
+ { id:'labyrinth', name:'Labyrinth', type:'Maze Puzzle Adventure', label:'Independent',
+   icon:'assets/app-icons/labyrinth.jpg', tileBg:'#52785C',
+   url:'https://apps.apple.com/app/apple-store/id6831058778?pt=127806462&ct=Portfolio&mt=8',
+   summary:'A papercraft maze adventure with 120 levels across 10 worlds. Solve puzzles, take on daily challenges, and build and share your own mazes.' },
  { id:'daybook', name:'Daybook', type:'Daily Planning & Journaling', label:'Independent',
    icon:'assets/app-icons/daybook.jpg', tileBg:'#C8552F',
    url:'https://apps.apple.com/app/apple-store/id6818105743?pt=127806462&ct=Website&mt=8',
@@ -26,6 +30,7 @@ const APPS = [
 ];
 
 const META = { // lookup ids + fallbacks
+ "labyrinth": {"trackId": 6831058778, "country": "us", "age": "4+", "genre": "Games", "size": "41.4", "lang": "EN", "langSub": "One language", "seller": "Pavel Bohomolnyi", "title": "Labyrinth: Escape to survive"},
  'daybook':           { trackId:6818105743, country:'us', age:'9+',  genre:'Productivity',     size:'29.9', lang:'EN', langSub:'One language',   seller:'Pavel Bohomolnyi', title:'Daybook: tasks, plans, notes' },
  'recipe-book':       { trackId:6745474168, country:'us', age:'9+',  genre:'Food & Drink',     size:'36.5', lang:'EN', langSub:'+ 18 More', seller:'Pavel Bohomolnyi', title:'Recipe Book: Organize & Plan' },
  'no-smoke-today':    { trackId:6758665758, country:'us', age:'18+', genre:'Health & Fitness', size:'33.5', lang:'EN', langSub:'+ 15 More', seller:'Pavel Bohomolnyi', title:'No Smoke Today: Quit Tracker' },
